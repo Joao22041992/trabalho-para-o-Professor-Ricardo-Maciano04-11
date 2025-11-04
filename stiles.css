@@ -1,0 +1,50 @@
+/* ==========================================================================
+   ESTILOS GERAIS E CONFIGURAÇÕES DO BODY
+   ========================================================================== */
+
+/* Define um comportamento de rolagem suave ao clicar em links de âncora */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Define a fonte padrão para toda a página */
+  font-family: "Inter", sans-serif;
+  /* Cor de fundo suave para a página */
+  background-color: #f8f9fa; /* Um cinza um pouco mais claro que o e9ecef */
+}
+
+/* ==========================================================================
+   ESTILOS PARA OS CARDS DE SEÇÃO
+   ========================================================================== */
+
+/* Estilo base para os cards que contêm as seções principais (Apresentação, Áreas, etc.) */
+.section-card {
+  background-color: #ffffff; /* Fundo branco para os cards */
+  border-radius: 12px; /* Bordas arredondadas */
+  padding: 2.5rem; /* Espaçamento interno */
+  margin-bottom: 3rem; /* Espaçamento entre as seções */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Sombra suave para dar profundidade */
+  border: 1px solid #dee2e6; /* Borda sutil */
+}
+
+/* ==========================================================================
+   ESTILOS PARA OS TÍTULOS DAS SEÇÕES
+   ========================================================================== */
+
+.header-title {
+  color: #0d6efd; /* Cor azul primária do Bootstrap */
+  border-bottom: 3px solid #0d6efd; /* Linha inferior para destaque */
+  padding-bottom: 0.5rem; /* Espaçamento abaixo do texto do título */
+  margin-bottom: 2rem; /* Espaçamento abaixo da linha */
+}
+
+/* ==========================================================================
+   AJUSTES PARA TELAS MENORES (RESPONSIVIDADE)
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .section-card {
+    padding: 1.5rem; /* Reduz o espaçamento interno em telas menores */
+  }
+}
